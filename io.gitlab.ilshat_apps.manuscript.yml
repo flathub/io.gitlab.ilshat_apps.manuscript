@@ -1,6 +1,6 @@
 app-id: io.gitlab.ilshat_apps.manuscript
 runtime: org.gnome.Platform
-runtime-version: '50'
+runtime-version: '51'
 sdk: org.gnome.Sdk
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.rust-stable
@@ -32,7 +32,7 @@ build-options:
     CARGO_REGISTRIES_CRATES_IO_PROTOCOL: sparse
 
 modules:
-  # Spell-check backend used by the editor's source views. Not in the GNOME 50
+  # Spell-check backend used by the editor's source views. Not in the GNOME 51
   # runtime, so we build it from source.
   - name: libspelling
     buildsystem: meson
@@ -82,6 +82,6 @@ modules:
     sources:
       - type: git
         url: https://gitlab.com/ilshat-apps/manuscript.git
-        tag: v1.6.3
-        commit: eb42691f16520b010ecae4a012cc46a940f9e5b6
+        tag: v1.6.4
+        commit: ade447240d0463d0cfab75742cda9fe828c7c57c
       - cargo-sources.json
