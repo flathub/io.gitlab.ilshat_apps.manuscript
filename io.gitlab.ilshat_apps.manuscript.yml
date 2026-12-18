@@ -82,6 +82,6 @@ modules:
     sources:
       - type: git
         url: https://gitlab.com/ilshat-apps/manuscript.git
-        tag: v1.6.4
-        commit: ade447240d0463d0cfab75742cda9fe828c7c57c
+        tag: v1.7.0
+        commit: 2152ad0bf10cad6f232664c190295f7028014fba
       - cargo-sources.json
