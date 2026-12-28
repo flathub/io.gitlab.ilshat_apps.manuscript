@@ -18,9 +18,8 @@ finish-args:
   - --socket=wayland
   - --socket=fallback-x11
   - --share=ipc
-  # Network access for fetching remote images referenced as
-  # ![alt](https://…) — bytes are read via gio::File::load_bytes_async
-  # and decoded in-process, never written to disk.
+  # Network access for remote images referenced as ![alt](https://…),
+  # fetched with libsoup and decoded in memory, never written to disk.
   - --share=network
   # GPU acceleration
   - --device=dri
@@ -82,6 +81,6 @@ modules:
     sources:
       - type: git
         url: https://gitlab.com/ilshat-apps/manuscript.git
-        tag: v1.7.0
-        commit: 2152ad0bf10cad6f232664c190295f7028014fba
+        tag: v1.8.0
+        commit: 572d326bdf7402614ad5715414584c2de4789467
       - cargo-sources.json
